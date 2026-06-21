@@ -1,45 +1,17 @@
-# Mecca Map 🕋
+# Mecca Map 🕋 during hajj season... NOTE: all this information about the map is fake. This is not real closed or checkpoints or open roads. All of this is fake information. Do not take it seriously. This is only a prototype map to show my project idea during the hajj season and how to solve the real PROBLEMS i face personaly during mecca in hajj season when i used to work in seasonal Hajj Job
 
-A high-quality, interactive map of **Mecca (مكة المكرمة)** built with
-[`flutter_map`](https://pub.dev/packages/flutter_map) and OpenStreetMap data.
-It opens centred on the **Kaaba** and lets you explore the city's streets,
-buildings and the holy sites of the Hajj.
+Hello, my name is Muath and I made this project to solve a problem I faced during Hajj season in Mecca City when I used to guide some buses with pilgrims inside.
 
-## Features
+So basically, what would happen is when I used to guide some bus drivers from Mina (مينا) to the hotel, we would get stuck around Mecca City because of 2 reasons:
+1. Unexpected road closures
+2. Checkpoints in unexpected spots or directions that we didn't anticipate (sometimes they let us through and sometimes not)
 
-- **Three high-quality basemaps** you can switch between live:
-  - **Streets** — CARTO Voyager raster tiles (crisp roads & building footprints)
-  - **Detailed** — classic OpenStreetMap rendering
-  - **Satellite** — Esri World Imagery with a transparent roads/labels overlay,
-    so every building and tent city in Mina/Arafat is visible as it really looks
-- **Retina (`@2x`) tiles** on high-density displays for a sharp look
-- **Curated landmarks** with tappable pins and info cards: the Kaaba,
-  Masjid al-Haram, Abraj Al-Bait, Jabal al-Nour, Mina, the Jamarat, Muzdalifah,
-  Mount Arafat and Masjid Aisha
-- **Smooth animated camera** — zoom buttons and a one-tap "recentre on the Kaaba"
-  control
-- Camera constrained to the greater-Mecca area, with proper map attribution
+I used to use Google Maps and Apple Maps to navigate to my location, BUT the problem is both Apple and Google Maps failed to guide me without wasting hours of turning around again and again DURING rush hours in Mecca City — where one wrong turn could waste around 30 minutes to 1 hour just for a single U-turn if you encountered a road closure. Even when I used local maps like Balady+, it was good BUT it was not perfect at that time.
 
-## Running
+So I made this Flutter map prototype as an idea for how I WILL FIX the road closure and checkpoint location problems, without needing to turn around and waste more time — and to know which route to take to find the fastest road to my destination.
 
-```bash
-flutter pub get
-flutter run -d macos     # or: -d chrome, an Android/iOS device, etc.
-```
-
-> The map loads its tiles over the network, so an internet connection is
-> required. macOS network-client and Android `INTERNET` permissions are already
-> configured.
-
-## Project layout
-
-| File | Purpose |
-| --- | --- |
-| [lib/main.dart](lib/main.dart) | App + map page, controls, markers and info cards |
-| [lib/map_styles.dart](lib/map_styles.dart) | The selectable basemap styles & tile sources |
-| [lib/landmarks.dart](lib/landmarks.dart) | Curated Mecca landmarks and their coordinates |
-
-## Attribution
-
-Map data © OpenStreetMap contributors. Tiles © CARTO and Esri (and their data
-providers) for the respective styles.
+And by the way, are you wondering why I included car size in the map? Well, because one time when I was guiding a bus driver with pilgrims inside, map apps like Google Maps and Apple Maps don't know what car size you have, so sometimes they FORCE you to go through small towns/neighborhoods where buses or large cars in general can't really fit. So this map helps you know:
+1. What car size you have
+2. Which roads are closed and where all the checkpoints or open roads are
+3. Whether a road will be closed, have a checkpoint, or be open
+4. This map was an idea in my head to HELP people move around Mecca City better and faster for a better Hajj experience for pilgrims, so they have the best experience in Mecca City without having to waste hours moving around the city until they reach their destination
